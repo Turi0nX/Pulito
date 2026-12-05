@@ -685,6 +685,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "084462b47a.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "08d59ed715.com"
       ]
     },
@@ -1214,6 +1225,17 @@
       "url-filter": ".*",
       "if-domain": [
         "0x01n2ptpuz3.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "1-1ads.com"
       ]
     },
     "action": {
@@ -4106,6 +4128,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "1kinl35iw8ry5umobcien7z9e64vb.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "1knhg4mmq.de"
       ]
     },
@@ -6757,6 +6790,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "26tyv74gw6oe7cbl.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "2759c90491.com"
       ]
     },
@@ -7880,6 +7924,17 @@
       "url-filter": ".*",
       "if-domain": [
         "2qbjvejwz7gpuzyhlz7h.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "2qhqbjh9nlvpy5.cfd"
       ]
     },
     "action": {
@@ -9342,6 +9397,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "37zv6g8qjx4gx69.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "38167473.xyz"
       ]
     },
@@ -9783,6 +9849,17 @@
       "url-filter": ".*",
       "if-domain": [
         "3esm.consubebe.es"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "3ev7jufqfloo8h2e36.cfd"
       ]
     },
     "action": {
@@ -14809,6 +14886,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "6vm7c1lrv8rubizgr.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "6wnybybh121q1jn9y3cfqb8ijym.cfd"
       ]
     },
@@ -16328,6 +16416,28 @@
       "url-filter": ".*",
       "if-domain": [
         "7tnqeentnq56j4jfrq.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "7tuixtbtwbrfu993reph.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "7ut9n4f4ugecpyk1.rest"
       ]
     },
     "action": {
@@ -63704,6 +63814,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ablebath.info"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ablecdp.com"
       ]
     },
@@ -65751,6 +65872,17 @@
       "url-filter": ".*",
       "if-domain": [
         "abortphecda.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "abosoutas.click"
       ]
     },
     "action": {
@@ -67983,6 +68115,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "accordpackrat.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "accountancy.bppeloqua.com"
       ]
     },
@@ -68281,6 +68424,17 @@
       "url-filter": ".*",
       "if-domain": [
         "acdojsqocgvoj.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "acdphtbdzzuhu.space"
       ]
     },
     "action": {
@@ -68886,6 +69040,17 @@
       "url-filter": ".*",
       "if-domain": [
         "aclordi.actonservice.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "aclpbkaabr.com"
       ]
     },
     "action": {
@@ -70437,6 +70602,17 @@
       "url-filter": ".*",
       "if-domain": [
         "actonsoftware.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "actordensfidessa.cfd"
       ]
     },
     "action": {
@@ -82734,17 +82910,6 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
-        "adrolays.de"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": ".*",
-      "if-domain": [
         "adroll.com"
       ]
     },
@@ -87586,6 +87751,28 @@
       "url-filter": ".*",
       "if-domain": [
         "adserver01.de"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "adserver1-images.backbeatmedia.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "adserver1.backbeatmedia.com"
       ]
     },
     "action": {
@@ -95824,6 +96011,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "afnkxpqtgopan.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "afnnpycuwoh.in"
       ]
     },
@@ -97617,6 +97815,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "agqhqafpiarm.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "agqoshfujku.com"
       ]
     },
@@ -98519,6 +98728,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ahsgkxnrvys.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ahskummakjt.com"
       ]
     },
@@ -98597,6 +98817,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ahtplqvbxkule.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ahtxpxfxjv.com"
       ]
     },
     "action": {
@@ -101445,6 +101676,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "akdfsgwvezwof.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "akdnhszqeqasz.store"
       ]
     },
@@ -101633,6 +101875,17 @@
       "url-filter": ".*",
       "if-domain": [
         "aklamator.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "aklhuzbcqwogt.online"
       ]
     },
     "action": {
@@ -103535,6 +103788,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "alidspiglets.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "alienateditem.com"
       ]
     },
@@ -104822,6 +105086,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "almostunited.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "almsmencatclawbindery.cyou"
       ]
     },
@@ -105285,6 +105560,17 @@
       "url-filter": ".*",
       "if-domain": [
         "alrplssumdqve.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "alrunacassiecasque.cfd"
       ]
     },
     "action": {
@@ -107925,6 +108211,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ampulemaficbelches.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ampweugsobwzb.website"
       ]
     },
     "action": {
@@ -120167,6 +120464,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "aoaogbbeegaqe.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "aobfnurtqxnio.online"
       ]
     },
@@ -122115,6 +122423,17 @@
       "url-filter": ".*",
       "if-domain": [
         "apitiny.net"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "apitongcarcelracon.cfd"
       ]
     },
     "action": {
@@ -134082,6 +134401,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "apyziknjepmfl.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "apzptquixoyr.com"
       ]
     },
@@ -134182,6 +134512,17 @@
       "url-filter": ".*",
       "if-domain": [
         "aqeognplbpirm.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "aqfzufahshuk.in"
       ]
     },
     "action": {
@@ -134996,6 +135337,17 @@
       "url-filter": ".*",
       "if-domain": [
         "arborerplanful.shop"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "arborssarongoilman.cyou"
       ]
     },
     "action": {
@@ -138009,6 +138361,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ascparord.in"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ascpqnj-oam.global.ssl.fastly.net"
       ]
     },
@@ -138153,6 +138516,17 @@
       "url-filter": ".*",
       "if-domain": [
         "asecv.xyz"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "aselliurea.com"
       ]
     },
     "action": {
@@ -140297,6 +140671,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "assurgehopis.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "asswageignorer.cfd"
       ]
     },
@@ -142234,6 +142619,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ato.mx"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "atochaicones.com"
       ]
     },
     "action": {
@@ -147535,6 +147931,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "awigkovfqfjkb.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "awiikkjgstrym.online"
       ]
     },
@@ -147547,6 +147954,17 @@
       "url-filter": ".*",
       "if-domain": [
         "awin1.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "awiuarlbuveqb.website"
       ]
     },
     "action": {
@@ -148350,6 +148768,17 @@
       "url-filter": ".*",
       "if-domain": [
         "axiaffiliates.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "axiferaponica.rest"
       ]
     },
     "action": {
@@ -152958,6 +153387,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "b7zyb7coycfouw.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "b8036a31fa.com"
       ]
     },
@@ -153542,6 +153982,17 @@
       "url-filter": ".*",
       "if-domain": [
         "backoffice.verintsystemsinc.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "backsetaspises.com"
       ]
     },
     "action": {
@@ -154542,6 +154993,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "balizerecipes.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "balkersestian.com"
       ]
     },
@@ -155291,6 +155753,17 @@
       "url-filter": ".*",
       "if-domain": [
         "banlieuopiningpangene.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "bannacksubfeu.cyou"
       ]
     },
     "action": {
@@ -159844,6 +160317,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "bduchjoydmnjx.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "bdutrfpls.com"
       ]
     },
@@ -161648,6 +162132,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "begaudranglehoofrot.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "begband.com"
       ]
     },
@@ -162947,6 +163442,17 @@
       "url-filter": ".*",
       "if-domain": [
         "bengaldoppio.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "benignjatoindic.cfd"
       ]
     },
     "action": {
@@ -166444,6 +166950,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "bhbupjuxebpxd.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "bhbydrisbxmnu.site"
       ]
     },
@@ -169513,6 +170030,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "bisontanks.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "bisque-bison-333202.hostingersite.com"
       ]
     },
@@ -170393,6 +170921,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "bjixjdcgmshfk.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "bjjky.cfd"
       ]
     },
@@ -170405,6 +170944,17 @@
       "url-filter": ".*",
       "if-domain": [
         "bjjmzlttzzs.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "bjkfnkedcmxuh.com"
       ]
     },
     "action": {
@@ -170537,6 +171087,28 @@
       "url-filter": ".*",
       "if-domain": [
         "bjrnhbqgaabez.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "bjsldgjjisnew.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "bjtbftnsaffhh.online"
       ]
     },
     "action": {
@@ -173495,6 +174067,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "bloopersporouscaunch.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "bloopromaika.cfd"
       ]
     },
@@ -173573,6 +174156,17 @@
       "url-filter": ".*",
       "if-domain": [
         "blownshortia.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "blowsperatecappers.cfd"
       ]
     },
     "action": {
@@ -174299,6 +174893,17 @@
       "url-filter": ".*",
       "if-domain": [
         "bluntnebulous.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "bluntscalpel.com"
       ]
     },
     "action": {
@@ -177863,6 +178468,17 @@
       "url-filter": ".*",
       "if-domain": [
         "bombrw.netshoes.com.br"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "bombveguuskdi.online"
       ]
     },
     "action": {
@@ -181987,6 +182603,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "brakedteacup.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "brakenormally.com"
       ]
     },
@@ -183692,6 +184319,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "bravecoral.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "bravefork.com"
       ]
     },
@@ -184859,6 +185497,28 @@
       "url-filter": ".*",
       "if-domain": [
         "brightcom.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "brightcoral.biz"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "brightcoral.pro"
       ]
     },
     "action": {
@@ -187201,6 +187861,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "brushetlengthychorous.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "brusklylawton.com"
       ]
     },
@@ -187829,6 +188500,17 @@
       "url-filter": ".*",
       "if-domain": [
         "bssgnowkrcjpm.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "bstknvimlfpkm.website"
       ]
     },
     "action": {
@@ -188632,6 +189314,17 @@
       "url-filter": ".*",
       "if-domain": [
         "btrlvukwtlqyc.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "btroakqtstykg.site"
       ]
     },
     "action": {
@@ -189467,6 +190160,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "budzuhvgyppka.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "bue-whatsapp.com"
       ]
     },
@@ -189589,6 +190293,17 @@
       "url-filter": ".*",
       "if-domain": [
         "bugdsm.buffalo-boots.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "buggedsnuggly.com"
       ]
     },
     "action": {
@@ -190149,6 +190864,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "bullseye.backbeatmedia.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "bullwhip.cloud"
       ]
     },
@@ -190260,6 +190986,17 @@
       "url-filter": ".*",
       "if-domain": [
         "bummestsplodgy.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "bumotavqfvvcl.website"
       ]
     },
     "action": {
@@ -191030,6 +191767,17 @@
       "url-filter": ".*",
       "if-domain": [
         "burtonsmucin.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "burtuvozbmi.in"
       ]
     },
     "action": {
@@ -195649,6 +196397,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "c1mk1oe9jo3hz2hp.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "c20700ec5a.com"
       ]
     },
@@ -196419,6 +197178,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "cachoustalls.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "cachuadirked.top"
       ]
     },
@@ -196827,6 +197597,17 @@
       "url-filter": ".*",
       "if-domain": [
         "cajewar736.wixsite.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "cajlyseoojoxc.website"
       ]
     },
     "action": {
@@ -199532,6 +200313,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "cantpass.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "cantripobliges.com"
       ]
     },
@@ -200710,6 +201502,17 @@
       "url-filter": ".*",
       "if-domain": [
         "carefulcoffee.info"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "carefulcoffee.org"
       ]
     },
     "action": {
@@ -205846,6 +206649,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "cdnaffs.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "cdnapi.net"
       ]
     },
@@ -206408,6 +207222,17 @@
       "url-filter": ".*",
       "if-domain": [
         "cdymqigrkwzav.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "cdzpdvhgxwvqw.site"
       ]
     },
     "action": {
@@ -207793,6 +208618,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "certainbagel.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "certainband.com"
       ]
     },
@@ -207827,6 +208663,17 @@
       "url-filter": ".*",
       "if-domain": [
         "certainmoss.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "certainpapaya.pro"
       ]
     },
     "action": {
@@ -208596,6 +209443,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "cfmprzuecwysj.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "cfmzsjeqvnjru.site"
       ]
     },
@@ -208971,6 +209829,17 @@
       "url-filter": ".*",
       "if-domain": [
         "cgknxinrt.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "cglsxufyrolwa.website"
       ]
     },
     "action": {
@@ -212139,6 +213008,17 @@
       "url-filter": ".*",
       "if-domain": [
         "childrenoftheclouds.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "childreoilishbilify.cyou"
       ]
     },
     "action": {
@@ -219068,6 +219948,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "clickedyclick.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "clickening.com"
       ]
     },
@@ -221555,6 +222446,17 @@
       "url-filter": ".*",
       "if-domain": [
         "clnbze.telemagazyn.pl"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "clncmuylcjgzb.online"
       ]
     },
     "action": {
@@ -225790,6 +226692,17 @@
       "url-filter": ".*",
       "if-domain": [
         "cockynecklace.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "cocleaqueme.com"
       ]
     },
     "action": {
@@ -231268,6 +232181,17 @@
       "url-filter": ".*",
       "if-domain": [
         "conchesabbotszindiq.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "concholiviers.com"
       ]
     },
     "action": {
@@ -237229,6 +238153,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "coolbanjo.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "coolbonsai.com"
       ]
     },
@@ -237395,6 +238330,17 @@
       "url-filter": ".*",
       "if-domain": [
         "coolserving.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "coolsphere.biz"
       ]
     },
     "action": {
@@ -238847,6 +239793,17 @@
       "url-filter": ".*",
       "if-domain": [
         "coshermolochs.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "cosignsreeper.com"
       ]
     },
     "action": {
@@ -241387,6 +242344,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "coyolparkassleekit.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "coyoteshell.com"
       ]
     },
@@ -242499,6 +243467,17 @@
       "url-filter": ".*",
       "if-domain": [
         "cqfhggbbichpi.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "cqfkvynlhdbov.website"
       ]
     },
     "action": {
@@ -244852,6 +245831,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "cricketrock.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "criesspiceclack.com"
       ]
     },
@@ -245567,6 +246557,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "crommecantalagrumps.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "croni.site"
       ]
     },
@@ -245656,6 +246657,17 @@
       "url-filter": ".*",
       "if-domain": [
         "croppasmotter.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "croppiegonofs.click"
       ]
     },
     "action": {
@@ -246338,6 +247350,17 @@
       "url-filter": ".*",
       "if-domain": [
         "cruel-love.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "cruelermeak.com"
       ]
     },
     "action": {
@@ -248087,6 +249110,17 @@
       "url-filter": ".*",
       "if-domain": [
         "csvtu.bmolending.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "csvwyeccedtbf.online"
       ]
     },
     "action": {
@@ -252904,6 +253938,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "cvxbpjpaijtsw.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "cvxkkuhbqgwxo.space"
       ]
     },
@@ -254389,6 +255434,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "cyphersalferes.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "cyphersehuawa.cfd"
       ]
     },
@@ -254951,6 +256007,17 @@
       "url-filter": ".*",
       "if-domain": [
         "czb1wgqx79lef2c.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "czbzqmwgvasbn.online"
       ]
     },
     "action": {
@@ -268920,6 +269987,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "daloqvkiw.in"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "dalrmayksroqa.online"
       ]
     },
@@ -269548,6 +270626,17 @@
       "url-filter": ".*",
       "if-domain": [
         "daque.cn"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "daqvubkuhfvgm.space"
       ]
     },
     "action": {
@@ -277049,6 +278138,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "daurgzcbhcbyd.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "dautingquieter.rest"
       ]
     },
@@ -277072,6 +278172,17 @@
       "url-filter": ".*",
       "if-domain": [
         "davipkybnzfji.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "davitsasin.rest"
       ]
     },
     "action": {
@@ -283385,6 +284496,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "dejectsloins.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "dejpog.sunstar-shop.jp"
       ]
     },
@@ -285882,6 +287004,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "desiremidget.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "desirerdiffers.cfd"
       ]
     },
@@ -286796,6 +287929,17 @@
       "url-filter": ".*",
       "if-domain": [
         "devacton.simpleviewinc.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "devahplmilzvu.website"
       ]
     },
     "action": {
@@ -289172,6 +290316,17 @@
       "url-filter": ".*",
       "if-domain": [
         "dhxbrqtpallzi.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "dhxmhdftrsqkv.space"
       ]
     },
     "action": {
@@ -293505,6 +294660,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "dineticageist.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "dingbuckle.com"
       ]
     },
@@ -293539,6 +294705,17 @@
       "url-filter": ".*",
       "if-domain": [
         "dingpantomimehumidity.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "dingusafrete.com"
       ]
     },
     "action": {
@@ -298785,6 +299962,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "dlilirsoycpcv.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "dlink-staging.blueapron.com"
       ]
     },
@@ -301788,6 +302976,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "doisnqhiovnlm.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "dojmyftcqwcjx.space"
       ]
     },
@@ -303076,6 +304275,17 @@
       "url-filter": ".*",
       "if-domain": [
         "dosagepettytrust.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "doservinculo.com"
       ]
     },
     "action": {
@@ -306662,6 +307872,17 @@
       "url-filter": ".*",
       "if-domain": [
         "drongosamice.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "droolyanosia.cyou"
       ]
     },
     "action": {
@@ -312238,6 +313459,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "dtdsjoevwjldh.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "dtdwizneu.com"
       ]
     },
@@ -313746,6 +314978,17 @@
       "url-filter": ".*",
       "if-domain": [
         "dunnitecandleworths.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "dunoahgggpysj.online"
       ]
     },
     "action": {
@@ -316221,6 +317464,17 @@
       "url-filter": ".*",
       "if-domain": [
         "dyqzjfpmlkwsv.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "dyqzwgcbmgwbg.site"
       ]
     },
     "action": {
@@ -324690,6 +325944,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "edqsizacepmtz.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "edrbkcbxdkbig.site"
       ]
     },
@@ -326142,6 +327407,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "efficientbook.biz"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "efficientdenim.com"
       ]
     },
@@ -326231,6 +327507,17 @@
       "url-filter": ".*",
       "if-domain": [
         "effulgenttempest.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "effusoextund.com"
       ]
     },
     "action": {
@@ -330168,6 +331455,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "elfqkfunkqddj.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "elgas.actonservice.com"
       ]
     },
@@ -330224,6 +331522,17 @@
       "url-filter": ".*",
       "if-domain": [
         "elidesevetideinverts.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "elidesidantpercent.cyou"
       ]
     },
     "action": {
@@ -330422,6 +331731,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ellasarfanned.qpon"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ellcushingtissues.cfd"
       ]
     },
     "action": {
@@ -332951,6 +334271,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "eluantbested.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "eludestop.cyou"
       ]
     },
@@ -333040,6 +334371,17 @@
       "url-filter": ".*",
       "if-domain": [
         "eluxer.net"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "elvetcatarrh.com"
       ]
     },
     "action": {
@@ -337407,6 +338749,17 @@
       "url-filter": ".*",
       "if-domain": [
         "emprisebuccatecappy.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "empty-player.com"
       ]
     },
     "action": {
@@ -342576,6 +343929,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "eooqgmeyshwkm.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "eooqsugwlovxh.site"
       ]
     },
@@ -342983,6 +344347,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "epicgameshubham.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "epicgolive.rainresources.com"
       ]
     },
@@ -343214,6 +344589,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "epitaphzoner.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "epito.xyz"
       ]
     },
@@ -343259,6 +344645,17 @@
       "url-filter": ".*",
       "if-domain": [
         "epjlfziryrpkg.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "epkcadlnmofbt.website"
       ]
     },
     "action": {
@@ -345085,6 +346482,17 @@
       "url-filter": ".*",
       "if-domain": [
         "eroge.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "erogenypiddler.click"
       ]
     },
     "action": {
@@ -352124,6 +353532,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "evitinglaniardbaga.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "evkiqntfztshq.online"
       ]
     },
@@ -352994,6 +354413,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ewruuqe5p8ca.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ewtawabtpntqo.site"
       ]
     },
     "action": {
@@ -356095,6 +357525,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "extrovertedreflection.pro"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "extsoft.info"
       ]
     },
@@ -359186,6 +360627,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "fairalley.biz"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "fairanalytics.de"
       ]
     },
@@ -359242,6 +360694,17 @@
       "url-filter": ".*",
       "if-domain": [
         "fairiesbranch.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "fairpatch.com"
       ]
     },
     "action": {
@@ -366204,6 +367667,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "fgsllneboulwq.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "fgsuxvboquxjg.website"
       ]
     },
@@ -368581,6 +370055,17 @@
       "url-filter": ".*",
       "if-domain": [
         "finebucket.info"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "finecomet.biz"
       ]
     },
     "action": {
@@ -372353,6 +373838,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "flizxmjdqqeubr.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "flkaollpxdilc.online"
       ]
     },
@@ -372640,6 +374136,17 @@
       "url-filter": ".*",
       "if-domain": [
         "flopperpupidae.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "floraleffuseswappet.cyou"
       ]
     },
     "action": {
@@ -374554,6 +376061,17 @@
       "url-filter": ".*",
       "if-domain": [
         "fnlvhy.wowma.jp"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "fnmcmqnijiluu.space"
       ]
     },
     "action": {
@@ -379294,6 +380812,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "fplotsyrup.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "fplxwidbwpfd.com"
       ]
     },
@@ -383320,6 +384849,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "fryffoxa.in"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "fryhqcgovlyee.space"
       ]
     },
@@ -386444,6 +387984,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "fussercaam.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "fussesperdix.cyou"
       ]
     },
@@ -387445,6 +388996,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "fwnvfwpa.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "fwovjoomvhbpf.website"
       ]
     },
@@ -387732,6 +389294,17 @@
       "url-filter": ".*",
       "if-domain": [
         "fxdxpwtuvqtfl.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "fxeludoiwsbzi.space"
       ]
     },
     "action": {
@@ -391846,6 +393419,17 @@
       "url-filter": ".*",
       "if-domain": [
         "garnishdecoction.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "garoberat.cyou"
       ]
     },
     "action": {
@@ -399776,6 +401360,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "gghkxilzfu.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ggifutcilvsbb.online"
       ]
     },
@@ -399964,6 +401559,17 @@
       "url-filter": ".*",
       "if-domain": [
         "gguphuaatdwtd.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ggvanidbisewg.online"
       ]
     },
     "action": {
@@ -401427,6 +403033,17 @@
       "url-filter": ".*",
       "if-domain": [
         "gilgulberat.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "gilgulbulbarcrommel.cfd"
       ]
     },
     "action": {
@@ -404737,6 +406354,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "gloriousalder.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "gloriousbeef.com"
       ]
     },
@@ -404936,6 +406564,17 @@
       "url-filter": ".*",
       "if-domain": [
         "glowingnews.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "glowingstream.com"
       ]
     },
     "action": {
@@ -415968,6 +417607,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "gowanslased.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "gowatchit.com"
       ]
     },
@@ -416057,6 +417707,17 @@
       "url-filter": ".*",
       "if-domain": [
         "gozncj.stealthangelsurvival.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "goznsiriuwirz.space"
       ]
     },
     "action": {
@@ -416958,6 +418619,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "gqxplplxfrhmf.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "gr-business.vodafone.com"
       ]
     },
@@ -417300,6 +418972,17 @@
       "url-filter": ".*",
       "if-domain": [
         "grainmass.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "grainporn.com"
       ]
     },
     "action": {
@@ -419995,6 +421678,17 @@
       "url-filter": ".*",
       "if-domain": [
         "grubgranted.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "gruesomefuture.com"
       ]
     },
     "action": {
@@ -423954,6 +425648,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "gxbzhhvumlzrx.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "gxcaxz.cresus.fr"
       ]
     },
@@ -423999,6 +425704,17 @@
       "url-filter": ".*",
       "if-domain": [
         "gxeftljatpnzm.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "gxevbrfdmzkcq.space"
       ]
     },
     "action": {
@@ -424142,6 +425858,17 @@
       "url-filter": ".*",
       "if-domain": [
         "gxpxmamikdcdq.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "gxqdydeanhxmb.site"
       ]
     },
     "action": {
@@ -424472,6 +426199,17 @@
       "url-filter": ".*",
       "if-domain": [
         "gyjerttqiqokh.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "gyjzkdmdwqibj.website"
       ]
     },
     "action": {
@@ -426847,6 +428585,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "hamsastatize.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "hamsterregisterlater.com"
       ]
     },
@@ -427409,6 +429158,17 @@
       "url-filter": ".*",
       "if-domain": [
         "haolesolio.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "haorisberated.com"
       ]
     },
     "action": {
@@ -432809,6 +434569,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "helpfulbrush.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "helpfulgate.com"
       ]
     },
@@ -434119,6 +435890,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hffxfbuartqzw.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hfgrhaczrhyet.site"
       ]
     },
     "action": {
@@ -438738,6 +440520,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "hjunjixcdjgua.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "hjwmppzycegil.space"
       ]
     },
@@ -439135,6 +440928,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hkvbsazrdhhaq.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hkvwzgulknuzb.space"
       ]
     },
     "action": {
@@ -439783,6 +441587,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "hmck55llt6pfl9n3bxyhgzhufv1.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "hmcncq.pierreetvacances.com"
       ]
     },
@@ -440015,6 +441830,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hmmjtuwoseygq.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hmmqhojegaupl.website"
       ]
     },
     "action": {
@@ -440411,6 +442237,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hnfuvjqpmzzey.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hnhfyspzxqxmu.website"
       ]
     },
     "action": {
@@ -440861,6 +442698,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "hockerhelmagedispart.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "hockeydoorrejoined.com"
       ]
     },
@@ -441236,6 +443084,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hogubqiagoail.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hogwcsryawaye.online"
       ]
     },
     "action": {
@@ -441730,6 +443589,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "homedjupon.click"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "homehardware.actonservice.com"
       ]
     },
@@ -442116,6 +443986,17 @@
       "url-filter": ".*",
       "if-domain": [
         "honkeybatavi.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "honorable-panic.com"
       ]
     },
     "action": {
@@ -442897,6 +444778,17 @@
       "url-filter": ".*",
       "if-domain": [
         "horralvends.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "horrenthyakume.click"
       ]
     },
     "action": {
@@ -446175,6 +448067,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hsrvu.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hssecqwjfflcg.online"
       ]
     },
     "action": {
@@ -449815,6 +451718,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "hwuwbmjetohwl.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "hwvzysmzxzpmf.online"
       ]
     },
@@ -450003,6 +451917,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hxjrxfwgbwlvk.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hxkoshfzqgpqz.website"
       ]
     },
     "action": {
@@ -450608,6 +452533,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hykrgpxkuhgnm.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hyllusmilleriddt.cfd"
       ]
     },
     "action": {
@@ -451444,6 +453380,17 @@
       "url-filter": ".*",
       "if-domain": [
         "hzpghqkvzrenc.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "hzqdgoussuofm.site"
       ]
     },
     "action": {
@@ -452687,6 +454634,17 @@
       "url-filter": ".*",
       "if-domain": [
         "iasbetaffiliates.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "iasveslyhtcir.site"
       ]
     },
     "action": {
@@ -455623,6 +457581,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ieutoghvltnyy.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ievdpg.humanscale.com"
       ]
     },
@@ -456823,6 +458792,17 @@
       "url-filter": ".*",
       "if-domain": [
         "igxqyi.iese.edu"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "igyggpcamwv.com"
       ]
     },
     "action": {
@@ -465589,6 +467569,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "imdnniftcncee.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "imecvabtszpnz.space"
       ]
     },
@@ -466612,6 +468603,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "immaterialweb.pro"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "immediateequivalentstunning.com"
       ]
     },
@@ -466866,6 +468868,17 @@
       "url-filter": ".*",
       "if-domain": [
         "immunocorp.actonservice.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "imnwcumzdlvym.site"
       ]
     },
     "action": {
@@ -479196,6 +481209,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ingzkzngpedzz.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "inhabitedgangoppose.com"
       ]
     },
@@ -483706,6 +485730,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "intonesberthsparamid.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "intopicmedia.com"
       ]
     },
@@ -485940,6 +487975,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ipaddresslabs.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ipbnhuvivnjef.site"
       ]
     },
     "action": {
@@ -489052,6 +491098,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "isrqowalzkdzf.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "isseidemark.cyou"
       ]
     },
@@ -490955,6 +493012,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ivkjpfhbkynsb.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ivlxufaxxdlll.site"
       ]
     },
@@ -491209,6 +493277,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ivyprolonginstalment.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ivzepjcfvhoqx.online"
       ]
     },
     "action": {
@@ -492782,6 +494861,17 @@
       "url-filter": ".*",
       "if-domain": [
         "izjvndjendqdv.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "izkgpsqkkhnqr.online"
       ]
     },
     "action": {
@@ -494453,6 +496543,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "javxtgkbxteye.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "javyvkzwwsf.com"
       ]
     },
@@ -495213,6 +497314,17 @@
       "url-filter": ".*",
       "if-domain": [
         "jchnourjtrbiw.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "jcieycddarkfo.space"
       ]
     },
     "action": {
@@ -497215,6 +499327,17 @@
       "url-filter": ".*",
       "if-domain": [
         "jetonmangeao.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "jetplnvlivoku.site"
       ]
     },
     "action": {
@@ -500118,6 +502241,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "jkctxcsnnlvqk.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "jkecnhkkvabir.space"
       ]
     },
@@ -501185,6 +503319,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "jmtlzprgaruaj.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "jmuvidgubn.in"
       ]
     },
@@ -501340,6 +503485,17 @@
       "url-filter": ".*",
       "if-domain": [
         "jnbtmnrktzdrt.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "jnekoiingpfvr.website"
       ]
     },
     "action": {
@@ -508148,6 +510304,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "justestslacked.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "justey.com"
       ]
     },
@@ -509864,6 +512031,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "jykxcqiefmaru.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "jylwetdthhwkf.site"
       ]
     },
@@ -510514,6 +512692,17 @@
       "url-filter": ".*",
       "if-domain": [
         "jzwghlxfjnwks.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "jzxdjxoscbctl.space"
       ]
     },
     "action": {
@@ -514573,6 +516762,17 @@
       "url-filter": ".*",
       "if-domain": [
         "kehkbsknnedlv.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "kehyskwilklaa.site"
       ]
     },
     "action": {
@@ -518840,6 +521040,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "kjfsjmnsylvys.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "kjgfkogotgdfg.site"
       ]
     },
@@ -522789,6 +525000,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "kophsrubs.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "kopsil.com"
       ]
     },
@@ -523307,6 +525529,17 @@
       "url-filter": ".*",
       "if-domain": [
         "kpjpu8m6p9bj685b7ijlewh7bb4o4q2v.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "kpjxzrynvrkkd.online"
       ]
     },
     "action": {
@@ -523988,6 +526221,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "kqwasjwamgotq.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "kqwvgzulratqt.space"
       ]
     },
@@ -524539,6 +526783,17 @@
       "url-filter": ".*",
       "if-domain": [
         "krxd.net"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "krxjzjiunbazz.website"
       ]
     },
     "action": {
@@ -526650,6 +528905,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "kwahucohl.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "kwaipjzkmtwct.site"
       ]
     },
@@ -527014,6 +529280,17 @@
       "url-filter": ".*",
       "if-domain": [
         "kwsjy9.oui.sncf"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "kwstzeefyfachq.com"
       ]
     },
     "action": {
@@ -527608,6 +529885,17 @@
       "url-filter": ".*",
       "if-domain": [
         "kyhmzwonysozy.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "kyhoaeuogezsd.website"
       ]
     },
     "action": {
@@ -533382,6 +535670,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "lawyeryunturf.click"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "lax1dude.com"
       ]
     },
@@ -534087,6 +536386,17 @@
       "url-filter": ".*",
       "if-domain": [
         "lbqoewlxbeydk.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "lbsfcygxcjhok.online"
       ]
     },
     "action": {
@@ -557417,6 +559727,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "loaninlams.click"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "loans.rategenius.com"
       ]
     },
@@ -561091,6 +563412,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "lorienvampey.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "loroschico.cfd"
       ]
     },
@@ -562038,6 +564370,17 @@
       "url-filter": ".*",
       "if-domain": [
         "lovingflag.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "lovingmelon.biz"
       ]
     },
     "action": {
@@ -566602,6 +568945,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "lucrumvoyaged.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ludaoqqvbr.com"
       ]
     },
@@ -567395,6 +569749,17 @@
       "url-filter": ".*",
       "if-domain": [
         "lurker.olx.com.br"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "lurpktewvsubw.space"
       ]
     },
     "action": {
@@ -569078,6 +571443,17 @@
       "url-filter": ".*",
       "if-domain": [
         "lxstat.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "lxswahjeinkcv.website"
       ]
     },
     "action": {
@@ -572895,6 +575271,17 @@
       "url-filter": ".*",
       "if-domain": [
         "magicalcocoa.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "magicalfern.info"
       ]
     },
     "action": {
@@ -594619,6 +597006,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "mathcurranossify.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "mathematicsefficiencyburnt.com"
       ]
     },
@@ -595104,6 +597502,17 @@
       "url-filter": ".*",
       "if-domain": [
         "maukinrosland.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "mauledcodedlumined.cfd"
       ]
     },
     "action": {
@@ -602022,6 +604431,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "meindregyppo.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "meineserver.com"
       ]
     },
@@ -602793,17 +605213,6 @@
       "url-filter": ".*",
       "if-domain": [
         "menepe.com"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": ".*",
-      "if-domain": [
-        "menews.org"
       ]
     },
     "action": {
@@ -604146,6 +606555,17 @@
       "url-filter": ".*",
       "if-domain": [
         "methodsdoldrumcloof.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "methodydiaxon.cyou"
       ]
     },
     "action": {
@@ -622119,6 +624539,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "mgw5jk0m.xyz"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "mgwawoyupykxh.online"
       ]
     },
@@ -624386,6 +626817,17 @@
       "url-filter": ".*",
       "if-domain": [
         "mimalloc.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "mimblesonglet.rest"
       ]
     },
     "action": {
@@ -628609,6 +631051,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "mlisppwofddht.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "mlkblr.la-becanerie.com"
       ]
     },
@@ -629203,6 +631656,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "mmihezzwpdwub.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "mmismm.com"
       ]
     },
@@ -629237,6 +631701,17 @@
       "url-filter": ".*",
       "if-domain": [
         "mmkat.net"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "mmkemxxzlmuof.website"
       ]
     },
     "action": {
@@ -635341,6 +637816,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "mpiffayjablst.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "mpio.io"
       ]
     },
@@ -636046,6 +638532,17 @@
       "url-filter": ".*",
       "if-domain": [
         "mqqhfyfavftyk.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "mqrshsbvchks.com"
       ]
     },
     "action": {
@@ -637508,6 +640005,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "mszxaubsojbxja.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "mt-business.vodafone.com"
       ]
     },
@@ -637883,6 +640391,17 @@
       "url-filter": ".*",
       "if-domain": [
         "mtmnpnokxdepb.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "mtnojwgfuvlge.space"
       ]
     },
     "action": {
@@ -640929,6 +643448,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "mwwuamuvjrjtg.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "mwxema.galerieslafayette.com"
       ]
     },
@@ -643096,6 +645626,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "myoyujauhsxzo.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "myp9641qbjcmjogyv9fvic.cfd"
       ]
     },
@@ -645132,6 +647673,17 @@
       "url-filter": ".*",
       "if-domain": [
         "nahuatlcodens.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "nahzkyxziecbc.website"
       ]
     },
     "action": {
@@ -654514,6 +657066,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "nhjsmvztzklno.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "nhk.or.jp"
       ]
     },
@@ -658947,6 +661510,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "nobbiermamelon.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "nobblespush.cyou"
       ]
     },
@@ -660114,6 +662688,17 @@
       "url-filter": ".*",
       "if-domain": [
         "nonstopanyoneslammed.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "nonsuchwaywode.rest"
       ]
     },
     "action": {
@@ -661951,6 +664536,17 @@
       "url-filter": ".*",
       "if-domain": [
         "nowtuma.net"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "noxalinta.rest"
       ]
     },
     "action": {
@@ -667340,6 +669936,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "nxneapdunwbnx.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "nxnfaqkrtfaus.space"
       ]
     },
@@ -669694,6 +672301,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "obaubuezelhym.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "obbmjwrjwqyrx.online"
       ]
     },
@@ -671532,6 +674150,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ocmufsnhvypis.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ocmwqltbwfdnu.space"
       ]
     },
     "action": {
@@ -674490,6 +677119,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ofnbaixikdyqt.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ofnpsvob.com"
       ]
     },
@@ -675029,6 +677669,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ogioglfzpbfnr.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ogitbkjirtzdi.site"
       ]
     },
@@ -675041,6 +677692,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ogivalacknow.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ogizpanii.com"
       ]
     },
     "action": {
@@ -676602,6 +679264,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "oisiimpyffnro.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "oit4.destinia.com.br"
       ]
     },
@@ -677153,6 +679826,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ojxdcxgkozqw.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ojxmekvdmnpih.space"
       ]
     },
     "action": {
@@ -684148,6 +686832,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "onsxxhccetiru.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ontalpilageblautok.cyou"
       ]
     },
@@ -684996,6 +687691,17 @@
       "url-filter": ".*",
       "if-domain": [
         "opbdps.bonprix.fi"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "opbpbhnofjfdr.online"
       ]
     },
     "action": {
@@ -686095,6 +688801,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ophitescrosnechazans.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ophoacit.com"
       ]
     },
@@ -686305,6 +689022,17 @@
       "url-filter": ".*",
       "if-domain": [
         "opnodufzrclmth.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "opnzrygcias.in"
       ]
     },
     "action": {
@@ -688339,6 +691067,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ordjilhcqpohm.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ordmrsgobxeoc.website"
       ]
     },
@@ -688692,6 +691431,17 @@
       "url-filter": ".*",
       "if-domain": [
         "orientsweptautopsy.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "origami-web-visitors.com"
       ]
     },
     "action": {
@@ -691562,6 +694312,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "otspcufwir.in"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "otsujszdyleem.website"
       ]
     },
@@ -692266,6 +695027,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ouraxgpmmjzvb.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ourblogthing.com"
       ]
     },
@@ -692574,6 +695346,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "outbuzzhistiemonied.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "outcastalisp.shop"
       ]
     },
@@ -692740,6 +695523,17 @@
       "url-filter": ".*",
       "if-domain": [
         "outgoingproblem.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "outgrewunscaly.click"
       ]
     },
     "action": {
@@ -693773,6 +696567,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "overseawull.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "oversightpauserefreshment.com"
       ]
     },
@@ -693939,6 +696744,17 @@
       "url-filter": ".*",
       "if-domain": [
         "oviihhegivcrq.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ovisaccorf.rest"
       ]
     },
     "action": {
@@ -695699,6 +698515,17 @@
       "url-filter": ".*",
       "if-domain": [
         "oyllhwxhhwlir.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "oylof7t7515yquk9ufm8.rest"
       ]
     },
     "action": {
@@ -700318,6 +703145,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "palaiteconnersdaphnis.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "palaiterottle.com"
       ]
     },
@@ -700791,17 +703629,6 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
-        "pandect.es"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": ".*",
-      "if-domain": [
         "pandieslekach.cyou"
       ]
     },
@@ -700869,6 +703696,17 @@
       "url-filter": ".*",
       "if-domain": [
         "pangsoundpayback.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "pangsymmory.com"
       ]
     },
     "action": {
@@ -701705,6 +704543,17 @@
       "url-filter": ".*",
       "if-domain": [
         "parergygrates.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "parfaitzorro.click"
       ]
     },
     "action": {
@@ -707468,6 +710317,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "pehocyqmbffob.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "pehvwzyx.com"
       ]
     },
@@ -710669,6 +713529,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "pgizyksgvdtgz.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "pgjazhdxsg.com"
       ]
     },
@@ -712682,6 +715553,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "picaraenamour.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "picarro.actonservice.com"
       ]
     },
@@ -713221,6 +716103,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "pigmenthypnoid.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "pigmentpaper.com"
       ]
     },
@@ -713332,6 +716225,17 @@
       "url-filter": ".*",
       "if-domain": [
         "piilzpumrozlb.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "piiuxacppeqrh.website"
       ]
     },
     "action": {
@@ -714927,6 +717831,17 @@
       "url-filter": ".*",
       "if-domain": [
         "piratepx.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "pircsytemxrht.space"
       ]
     },
     "action": {
@@ -716708,6 +719623,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "pizzleskloof.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "pizzlessclimb.top"
       ]
     },
@@ -718336,6 +721262,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "plantdahlia.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "plantedschism.cyou"
       ]
     },
@@ -718590,6 +721527,17 @@
       "url-filter": ".*",
       "if-domain": [
         "platinumpla2023.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "platodabailey.click"
       ]
     },
     "action": {
@@ -720393,6 +723341,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "playfulbuffet.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "playfulglove.com"
       ]
     },
@@ -720427,6 +723386,17 @@
       "url-filter": ".*",
       "if-domain": [
         "playfulriver.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "playfulworld.pro"
       ]
     },
     "action": {
@@ -721241,6 +724211,17 @@
       "url-filter": ".*",
       "if-domain": [
         "pljwgqmzwiirx.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "plklgqedwlhfn.space"
       ]
     },
     "action": {
@@ -723055,6 +726036,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "pnpzwnzgsfyqq.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "pnqptxkdxkhff.site"
       ]
     },
@@ -723452,6 +726444,17 @@
       "url-filter": ".*",
       "if-domain": [
         "pockingmolla.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "pocopaleman.cfd"
       ]
     },
     "action": {
@@ -724090,6 +727093,17 @@
       "url-filter": ".*",
       "if-domain": [
         "pojyreynpyzim.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "pokableexarchs.com"
       ]
     },
     "action": {
@@ -724838,6 +727852,17 @@
       "url-filter": ".*",
       "if-domain": [
         "pomhbsbptivp.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "pommeenitrian.cyou"
       ]
     },
     "action": {
@@ -726883,6 +729908,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "positivepond.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "posopts.com"
       ]
     },
@@ -728797,6 +731833,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "pqoougqlowuud.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "pqooztnzwrtbk.store"
       ]
     },
@@ -729150,6 +732197,17 @@
       "url-filter": ".*",
       "if-domain": [
         "pr0m.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "prabhustrail.com"
       ]
     },
     "action": {
@@ -738620,6 +741678,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ptulmaatnk.in"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ptuvrnvucpoag.online"
       ]
     },
@@ -740908,6 +743977,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "pupmdphgci.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "pupogsamrc.in"
       ]
     },
@@ -742372,6 +745452,17 @@
       "url-filter": ".*",
       "if-domain": [
         "puttingob.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "puuixbptkrjfe.space"
       ]
     },
     "action": {
@@ -745297,6 +748388,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "q6rg31uii5fox4.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "q777.sfchronicle.com"
       ]
     },
@@ -745518,6 +748620,17 @@
       "url-filter": ".*",
       "if-domain": [
         "qacwnujgnoxmh.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "qadimkelclpnh.website"
       ]
     },
     "action": {
@@ -745826,6 +748939,17 @@
       "url-filter": ".*",
       "if-domain": [
         "qanwfsrmvcoco.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "qaoofwzqifvpk.site"
       ]
     },
     "action": {
@@ -747618,6 +750742,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "qfiafigmdphes.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "qfiiabgqceggh.site"
       ]
     },
@@ -748378,6 +751513,17 @@
       "url-filter": ".*",
       "if-domain": [
         "qhdlakajcgcul.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "qhfgcgylczzdq.website"
       ]
     },
     "action": {
@@ -749356,6 +752502,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "qjlwjjggqcoj.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "qjmesdjrgznq.net"
       ]
     },
@@ -749797,6 +752954,17 @@
       "url-filter": ".*",
       "if-domain": [
         "qksbin.nocturne.com.tr"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "qkspulxetwsib.site"
       ]
     },
     "action": {
@@ -750863,6 +754031,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "qnbmsguogplqg.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "qnbskk.oqvestir.com.br"
       ]
     },
@@ -751095,6 +754274,17 @@
       "url-filter": ".*",
       "if-domain": [
         "qnwxfphbpgtvx.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "qnyhhxpwvnetm.space"
       ]
     },
     "action": {
@@ -751920,6 +755110,17 @@
       "url-filter": ".*",
       "if-domain": [
         "qpnippagdkadi.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "qpolrukeqhxbb.site"
       ]
     },
     "action": {
@@ -754406,6 +757607,17 @@
       "url-filter": ".*",
       "if-domain": [
         "quaternhackler.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "quattycelebe.cyou"
       ]
     },
     "action": {
@@ -757914,6 +761126,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "qzozgfo9qk12z7e.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "qzpkxf.edenboutique.ro"
       ]
     },
@@ -759278,6 +762501,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "racketyemydesmaumet.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "rackforstorage.com"
       ]
     },
@@ -760126,6 +763360,17 @@
       "url-filter": ".*",
       "if-domain": [
         "raintwig.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rainviolet.com"
       ]
     },
     "action": {
@@ -761083,6 +764328,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ransomssixtine.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ranzvozcywrcl.site"
       ]
     },
     "action": {
@@ -762062,6 +765318,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ravm.tv"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ravpuhafowuwn.space"
       ]
     },
     "action": {
@@ -777175,6 +780442,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "rfshgxppmwlrk.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "rftjsuwyyzrjf.site"
       ]
     },
@@ -777220,6 +780498,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rfugjeqobps.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rfvbcdnoeffxv.online"
       ]
     },
     "action": {
@@ -777649,6 +780938,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rgwsxtshgpjwp.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rgxbnnwjgyjcj.online"
       ]
     },
     "action": {
@@ -778727,6 +782027,17 @@
       "url-filter": ".*",
       "if-domain": [
         "richwebmedia.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rickeyswolvishcinched.cfd"
       ]
     },
     "action": {
@@ -780002,6 +783313,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "rispitsy.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "risqugirsh.com"
       ]
     },
@@ -780443,6 +783765,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rjiabaqzpzndn.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rjjcdhqstwtpc.website"
       ]
     },
     "action": {
@@ -781279,6 +784612,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rlqaepldbfpar.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rlrjrfmcgqakj.space"
       ]
     },
     "action": {
@@ -783896,6 +787240,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "romanlyguatuso.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "romantiidate.com"
       ]
     },
@@ -784557,6 +787912,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rotabanner.kulichki.net"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rotasheathy.click"
       ]
     },
     "action": {
@@ -785733,6 +789099,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "rpqmxkobtbydz.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "rprdrouhlrnys.site"
       ]
     },
@@ -786492,6 +789869,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "rrekpymu.in"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "rretmobueggyz.site"
       ]
     },
@@ -787152,6 +790540,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "rsrgkzgjaoxwo.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "rsriezdmvjocq.com"
       ]
     },
@@ -787241,6 +790640,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rstat.rockmostbet.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rstkhrkomwwnz.space"
       ]
     },
     "action": {
@@ -788099,6 +791509,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rtk.io"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rtkafifcfouig.site"
       ]
     },
     "action": {
@@ -789209,6 +792630,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "rugosaaidman.click"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "rugosediactin.qpon"
       ]
     },
@@ -789782,6 +793214,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rumpelstiltskinhead.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rumplydiaster.rest"
       ]
     },
     "action": {
@@ -790914,6 +794357,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "rvffpkqpkfqfl.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "rvgnjgwynivil.site"
       ]
     },
@@ -790981,6 +794435,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rvjoiedxxq.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rvkwfhxfewzco.online"
       ]
     },
     "action": {
@@ -791784,6 +795249,17 @@
       "url-filter": ".*",
       "if-domain": [
         "rxdqldqeltnsz.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "rxejlzilribwc.online"
       ]
     },
     "action": {
@@ -796832,6 +800308,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "sabzaqkqlfkzi.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "sacaeruse.com"
       ]
     },
@@ -799164,6 +802651,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "saithdiamb.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "saixcbzjrieif.site"
       ]
     },
@@ -800155,6 +803653,17 @@
       "url-filter": ".*",
       "if-domain": [
         "sammierkelima.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "samogontendrybiffs.cyou"
       ]
     },
     "action": {
@@ -806589,6 +810098,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "schnookshastri.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "scholar.google.com"
       ]
     },
@@ -807206,6 +810726,17 @@
       "url-filter": ".*",
       "if-domain": [
         "scnt.rambler.ru"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "scntsyldyanjg.website"
       ]
     },
     "action": {
@@ -821538,6 +825069,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "servetordinal.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "servetraff.com"
       ]
     },
@@ -823507,6 +827049,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "sfhyvxbgitkin.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "sfiowpswyrit.in"
       ]
     },
@@ -823574,6 +827127,17 @@
       "url-filter": ".*",
       "if-domain": [
         "sfjynmfvwpaja.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "sfkxerdhuohwt.website"
       ]
     },
     "action": {
@@ -823728,6 +827292,17 @@
       "url-filter": ".*",
       "if-domain": [
         "sfsrch.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "sfsuwubtftphd.online"
       ]
     },
     "action": {
@@ -824278,6 +827853,17 @@
       "url-filter": ".*",
       "if-domain": [
         "sgua.jp"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "sgvgqtsivctfy.online"
       ]
     },
     "action": {
@@ -829062,6 +832648,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "siclecharact.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "sid.nordstrom.com"
       ]
     },
@@ -832692,6 +836289,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "sivodrrizzzo.in"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "siwashfetcher.top"
       ]
     },
@@ -836124,6 +839732,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "slmmxxqfaxtpi.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "slmpjaeljsjkt.website"
       ]
     },
@@ -836202,6 +839821,17 @@
       "url-filter": ".*",
       "if-domain": [
         "sloggerdels.qpon"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "slonkarunaclaret.cyou"
       ]
     },
     "action": {
@@ -873865,6 +877495,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "snoodedhills.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "snoozlesmokers.cyou"
       ]
     },
@@ -874064,6 +877705,17 @@
       "url-filter": ".*",
       "if-domain": [
         "snowwaterfall.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "snpccpseqfzxb.online"
       ]
     },
     "action": {
@@ -883105,6 +886757,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "spcysuysskvlm.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "spcyzybmoffjj.space"
       ]
     },
@@ -885140,6 +888803,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "splleecokrfxf.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "splodgelunatickhakis.cfd"
       ]
     },
@@ -886471,6 +890145,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "spurgecoca.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "spuriousair.com"
       ]
     },
@@ -887286,6 +890971,17 @@
       "url-filter": ".*",
       "if-domain": [
         "squinredebit.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "squirequintar.click"
       ]
     },
     "action": {
@@ -896327,6 +900023,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "stailgouging.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "stairwellansweredsalute.com"
       ]
     },
@@ -896460,6 +900167,17 @@
       "url-filter": ".*",
       "if-domain": [
         "stalkoda.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "stalkywhiteys.rest"
       ]
     },
     "action": {
@@ -911188,6 +914906,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "stelaewhittaw.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "stella-nova.click"
       ]
     },
@@ -911794,6 +915523,17 @@
       "url-filter": ".*",
       "if-domain": [
         "stickynotepark.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "stiff-rough.pro"
       ]
     },
     "action": {
@@ -912487,6 +916227,17 @@
       "url-filter": ".*",
       "if-domain": [
         "stokercashel.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "stokvissoorky.com"
       ]
     },
     "action": {
@@ -916810,6 +920561,17 @@
       "url-filter": ".*",
       "if-domain": [
         "substituteyonder.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "substrailcar.com"
       ]
     },
     "action": {
@@ -922364,6 +926126,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "swackbrawned.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "swaegoagzuctm.website"
       ]
     },
@@ -924069,6 +927842,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "swumteshqlocw.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "swwcyk.ahaber.com.tr"
       ]
     },
@@ -924906,6 +928690,17 @@
       "url-filter": ".*",
       "if-domain": [
         "sxjfhh.vcstar.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "sxjucumuasmes.space"
       ]
     },
     "action": {
@@ -933188,6 +936983,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tafwizkibbled.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tag-demo.mention-me.com"
       ]
     },
@@ -933409,6 +937215,17 @@
       "url-filter": ".*",
       "if-domain": [
         "tag.lexer.io"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "tag.lifmo.ai"
       ]
     },
     "action": {
@@ -934619,17 +938436,6 @@
       "url-filter": ".*",
       "if-domain": [
         "takeovershonesunflower.com"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": ".*",
-      "if-domain": [
-        "takethatad.com"
       ]
     },
     "action": {
@@ -940448,6 +944254,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tckmehcbollig.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tcliktrc.online"
       ]
     },
@@ -940691,6 +944508,17 @@
       "url-filter": ".*",
       "if-domain": [
         "tcytetsmyzeot.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "tczlnzsvxdrzo.site"
       ]
     },
     "action": {
@@ -946476,6 +950304,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "teuifzfyaavbr.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "teutonflanged.cfd"
       ]
     },
@@ -947841,6 +951680,17 @@
       "url-filter": ".*",
       "if-domain": [
         "thankfulbelt.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "thankfulbucket.biz"
       ]
     },
     "action": {
@@ -950964,6 +954814,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "thyrsuswasnt.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "thzdttylfphpn.site"
       ]
     },
@@ -952823,6 +956684,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tipplecassate.cyou"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tips.delt.io"
       ]
     },
@@ -953781,6 +957653,17 @@
       "url-filter": ".*",
       "if-domain": [
         "tjtawartfkjpb.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "tjvflpntvdhly.website"
       ]
     },
     "action": {
@@ -956486,6 +960369,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tlloqkofstoym.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tllsubjijyxqq.site"
       ]
     },
@@ -956552,6 +960446,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tlpxoimtqdhqcu.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tlqndgnfgmeue.site"
       ]
     },
@@ -956597,17 +960502,6 @@
       "url-filter": ".*",
       "if-domain": [
         "tlrzavbrosrsv.space"
-      ]
-    },
-    "action": {
-      "type": "block"
-    }
-  },
-  {
-    "trigger": {
-      "url-filter": ".*",
-      "if-domain": [
-        "tls.telemetry.swe.quicinc.com"
       ]
     },
     "action": {
@@ -958048,6 +961942,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tnqdoauzykjme.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tnrlowinajjgu.site"
       ]
     },
@@ -958885,6 +962790,17 @@
       "url-filter": ".*",
       "if-domain": [
         "toiletpaper.life"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "toiseddumous.rest"
       ]
     },
     "action": {
@@ -961975,6 +965891,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "towelrygemmily.click"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "towerfcu.actonservice.com"
       ]
     },
@@ -963087,6 +967014,17 @@
       "url-filter": ".*",
       "if-domain": [
         "tps.trovaprezzi.it"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "tptwdfxhbflqr.space"
       ]
     },
     "action": {
@@ -1000431,6 +1004369,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tsqeciflbqamx.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tsrhscoypwewv.site"
       ]
     },
@@ -1002972,6 +1006921,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tusmkqmx.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tusno.com"
       ]
     },
@@ -1003050,6 +1007010,17 @@
       "url-filter": ".*",
       "if-domain": [
         "tuttiesoilier.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "tuttisgynecol.com"
       ]
     },
     "action": {
@@ -1003303,6 +1007274,17 @@
       "url-filter": ".*",
       "if-domain": [
         "tvgpueilyophl.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "tviwvfjuqnauy.space"
       ]
     },
     "action": {
@@ -1004183,6 +1008165,17 @@
       "url-filter": ".*",
       "if-domain": [
         "twinrdsyte.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "twiqestibfawp.website"
       ]
     },
     "action": {
@@ -1005271,6 +1009264,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "txvkvyqsgupzu.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "txvoin.with2.net"
       ]
     },
@@ -1006239,6 +1010243,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "tznbtetcejiax.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "tznvsmuylzbfl.website"
       ]
     },
@@ -1007076,6 +1011091,17 @@
       "url-filter": ".*",
       "if-domain": [
         "uakbviletrmyf.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "uakilirdgnqqv.online"
       ]
     },
     "action": {
@@ -1008142,6 +1012168,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ucgmhokxghmfd.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ucgmznzpnance.space"
       ]
     },
@@ -1009067,6 +1013104,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ueb4.destinia.tw"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "uebinwthqivby.online"
       ]
     },
     "action": {
@@ -1010199,6 +1014247,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "ugpdyqavmwmwy.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "ugrgujwxjxsuf.space"
       ]
     },
@@ -1010574,6 +1014633,17 @@
       "url-filter": ".*",
       "if-domain": [
         "uhjcnbzhnnqqb.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "uhkrpsmnvcyoj.site"
       ]
     },
     "action": {
@@ -1011288,6 +1015358,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "uiqwlcgtdquxx.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "uirfrlwjizqjo.site"
       ]
     },
@@ -1011476,6 +1015557,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ujesfksoqoehq.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ujgedxuhnri.com"
       ]
     },
     "action": {
@@ -1015028,6 +1019120,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "uneheabmusewm.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "unehipynevdxv.online"
       ]
     },
@@ -1015469,6 +1019572,17 @@
       "url-filter": ".*",
       "if-domain": [
         "unhabittureens.click"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "unhairymammer.com"
       ]
     },
     "action": {
@@ -1017525,6 +1021639,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "unspeedgreenly.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "unspeedsnuffer.com"
       ]
     },
@@ -1017966,6 +1022091,17 @@
       "url-filter": ".*",
       "if-domain": [
         "unultrareenter.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "unuqq49vqhwrvjxx9.cfd"
       ]
     },
     "action": {
@@ -1018780,6 +1022916,17 @@
       "url-filter": ".*",
       "if-domain": [
         "upbeatpearl.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "upbeatpuppy.com"
       ]
     },
     "action": {
@@ -1020825,6 +1024972,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "urdymetus.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "urealath.com"
       ]
     },
@@ -1021848,6 +1026006,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "uruvxmycsxcel.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "uruwjzecxalwm.website"
       ]
     },
@@ -1021904,6 +1026073,17 @@
       "url-filter": ".*",
       "if-domain": [
         "urxbvw.tui.nl"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "urxozkjfrowiu.website"
       ]
     },
     "action": {
@@ -1023136,6 +1027316,17 @@
       "url-filter": ".*",
       "if-domain": [
         "usjeardahfoqc.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "usjuvmicttorn.website"
       ]
     },
     "action": {
@@ -1029163,6 +1033354,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "uuvcbzbbfpbxu.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "uuvmpwgygwuag.space"
       ]
     },
@@ -1030847,6 +1035049,17 @@
       "url-filter": ".*",
       "if-domain": [
         "uzevnf.realtystore.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "uzexyakoewwxp.space"
       ]
     },
     "action": {
@@ -1035433,6 +1039646,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "vengedramentorthros.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "vengeful-egg.com"
       ]
     },
@@ -1036775,6 +1040999,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "vetxhz8ppvveez2.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "veuocqovhua.com"
       ]
     },
@@ -1037634,6 +1041869,17 @@
       "url-filter": ".*",
       "if-domain": [
         "vglosh.courierpress.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "vgmzhhzcpvece.website"
       ]
     },
     "action": {
@@ -1040493,6 +1044739,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "violandtested.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "violateserenity.com"
       ]
     },
@@ -1042540,6 +1046797,17 @@
       "url-filter": ".*",
       "if-domain": [
         "vjbeoxtxjpvis.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "vjcgldwobwola.site"
       ]
     },
     "action": {
@@ -1045696,6 +1049964,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "voyltwfitsqwa.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "vozpublic.com"
       ]
     },
@@ -1046367,6 +1050646,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "vqiecvvbqxjll.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "vqiopvwlcnmsj.online"
       ]
     },
@@ -1046533,6 +1050823,17 @@
       "url-filter": ".*",
       "if-domain": [
         "vqvuid.kobetsu.co.jp"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "vqwqhqtrkcsnu.website"
       ]
     },
     "action": {
@@ -1048105,6 +1052406,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "vudizaymmmdyh.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "vudnpysryo.in"
       ]
     },
@@ -1048293,6 +1052605,17 @@
       "url-filter": ".*",
       "if-domain": [
         "vulnerableimmigrateaboveaverage.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "vulpicnoggins.com"
       ]
     },
     "action": {
@@ -1049975,6 +1054298,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "vyqrvpjqrdvrv.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "vyragdxymcqtw.online"
       ]
     },
@@ -1050217,6 +1054551,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "vzfagiyznejrn.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "vzhewqnhwcdsx.site"
       ]
     },
@@ -1050394,6 +1054739,17 @@
       "url-filter": ".*",
       "if-domain": [
         "vzqnoqlpkxejy.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "vzrlhyucpxuqt.website"
       ]
     },
     "action": {
@@ -1052561,6 +1056917,17 @@
       "url-filter": ".*",
       "if-domain": [
         "walter-larence.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "waltronhoar.com"
       ]
     },
     "action": {
@@ -1055035,6 +1059402,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wbkvaqjukrhqo.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wblkp4ae.xyz"
       ]
     },
@@ -1055597,6 +1059975,17 @@
       "url-filter": ".*",
       "if-domain": [
         "wcqoyugiqivdp.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "wcqxuxknyytnd.website"
       ]
     },
     "action": {
@@ -1064286,6 +1068675,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wgpuztqgtniyh.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wgqvnhvxdfgoe.online"
       ]
     },
@@ -1065221,6 +1069621,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "whimsicalsing.pro"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "whimsicalvantage.com"
       ]
     },
@@ -1065321,6 +1069732,17 @@
       "url-filter": ".*",
       "if-domain": [
         "whirlitmo.click"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "whirlpelerin.com"
       ]
     },
     "action": {
@@ -1067641,6 +1072063,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wilted-rate.pro"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wimnvaquyivpw.site"
       ]
     },
@@ -1068334,6 +1072767,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wiqldilunexpc.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wiqqcwenkdkcl.website"
       ]
     },
@@ -1068731,6 +1073175,17 @@
       "url-filter": ".*",
       "if-domain": [
         "wisjevyyjdjad.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "wismuthtishiyasoudans.cfd"
       ]
     },
     "action": {
@@ -1070479,6 +1074934,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wlyjowvphfywa.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wlyzvscpimkxvl.com"
       ]
     },
@@ -1071766,6 +1076232,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wojvodbihlkgk.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wokecrocodilebane.com"
       ]
     },
@@ -1072361,6 +1076838,17 @@
       "url-filter": ".*",
       "if-domain": [
         "woolierexopt.qpon"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "woolierinfants.com"
       ]
     },
     "action": {
@@ -1074054,6 +1078542,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wpmiqfcrmgiff.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wpmpbatrqbvma.online"
       ]
     },
@@ -1074572,6 +1079071,17 @@
       "url-filter": ".*",
       "if-domain": [
         "wqhlaexymgkyu.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "wqieqxqdfwjcp.space"
       ]
     },
     "action": {
@@ -1075858,6 +1080368,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wscyrqprfpndn.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wsdazglmaboql.store"
       ]
     },
@@ -1076035,6 +1080556,17 @@
       "url-filter": ".*",
       "if-domain": [
         "wsnrfb.modlily.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "wsoahsbrmlwic.site"
       ]
     },
     "action": {
@@ -1087276,6 +1091808,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "wymrycdctpnfj.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "wynnscanela.com"
       ]
     },
@@ -1088530,6 +1093073,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "xalheuhazmwiq.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "xamotrvpgkapn.site"
       ]
     },
@@ -1089080,6 +1093634,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "xblunfely.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "xbmady.daimaru-matsuzakaya.jp"
       ]
     },
@@ -1089246,6 +1093811,17 @@
       "url-filter": ".*",
       "if-domain": [
         "xbukaignsnyze.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "xbvytaiq.com"
       ]
     },
     "action": {
@@ -1089862,6 +1094438,28 @@
       "url-filter": ".*",
       "if-domain": [
         "xdeqcxwyepidj.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "xdgrprgkebmbq.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "xdguwdgqoquoh.website"
       ]
     },
     "action": {
@@ -1090873,6 +1095471,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "xfkoofhbchfor.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "xflnjtnmywule.website"
       ]
     },
@@ -1091336,6 +1095945,17 @@
       "url-filter": ".*",
       "if-domain": [
         "xglvldsblpkad.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "xglwccwyqt.com"
       ]
     },
     "action": {
@@ -1092568,6 +1097188,17 @@
       "url-filter": ".*",
       "if-domain": [
         "xiznql.laredoute.it"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "xizseljgkzva.com"
       ]
     },
     "action": {
@@ -1094811,6 +1099442,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "xnulzohhyelat.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "xnurnqmhkkmfe.online"
       ]
     },
@@ -1096263,6 +1100905,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "xrmo8f2ji3ci4i.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "xrmrrucxbusts.site"
       ]
     },
@@ -1096374,6 +1101027,17 @@
       "url-filter": ".*",
       "if-domain": [
         "xrqzzumoujvwx.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "xrsthbwqqqxnh.website"
       ]
     },
     "action": {
@@ -1097682,6 +1102346,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "xuezuffgvsaya.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "xuglajov.in"
       ]
     },
@@ -1097782,6 +1102457,17 @@
       "url-filter": ".*",
       "if-domain": [
         "xumborjnoxaub.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "xumctahyduixo.site"
       ]
     },
     "action": {
@@ -1099673,6 +1104359,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "xyjtjvwyecyzs.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "xykedvwnijdoj.space"
       ]
     },
@@ -1100080,6 +1104777,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "xzmnwxbozpywv.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "xznjmpdfeooje.space"
       ]
     },
@@ -1100367,6 +1105075,17 @@
       "url-filter": ".*",
       "if-domain": [
         "y4e04gql5o1b.www.nookgaming.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "y4euzgrb4xiohx3y2oc3z4i8jio.rest"
       ]
     },
     "action": {
@@ -1101786,6 +1106505,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ybgsyd.osharewalker.co.jp"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ybhteklrbprms.space"
       ]
     },
     "action": {
@@ -1103457,6 +1108187,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "yesbsmubcjmzw.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "yesgwyn.com"
       ]
     },
@@ -1104909,6 +1109650,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "yhohlymykjtzh.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "yhskfe.klipsch.com"
       ]
     },
@@ -1105460,6 +1110212,17 @@
       "url-filter": ".*",
       "if-domain": [
         "yiohzu.tsigs.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "yiokomcqsmzwd.site"
       ]
     },
     "action": {
@@ -1113599,6 +1118362,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "yxslciizhhers.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "yxwjlwthdrxb.com"
       ]
     },
@@ -1114688,6 +1119462,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "z1he4kvwy8x93gi7.rest"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "z1lktnvwfxmf22y2qepz5wgmu7696.cfd"
       ]
     },
@@ -1115041,6 +1119826,17 @@
       "url-filter": ".*",
       "if-domain": [
         "zafossbwimwu.in"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "zafrtzjccqwqx.space"
       ]
     },
     "action": {
@@ -1119891,6 +1124687,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "zip65pe9m6opzro1pc97y28fbzinu9quy.cfd"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "zipatsunbochur.qpon"
       ]
     },
@@ -1120266,6 +1125073,17 @@
       "url-filter": ".*",
       "if-domain": [
         "zjbjpgmkjgxtb.website"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "zjckhnepvxyvt.website"
       ]
     },
     "action": {
@@ -1120683,6 +1125501,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "zkagoxzusyrsk.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "zkc5.fleurancenature.fr"
       ]
     },
@@ -1121080,6 +1125909,17 @@
       "url-filter": ".*",
       "if-domain": [
         "zlahvpjktxngm.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "zlajwweistivw.website"
       ]
     },
     "action": {
@@ -1122608,6 +1127448,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "zoahvdjztkhne.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "zoaisgughwyvm.space"
       ]
     },
@@ -1122774,6 +1127625,17 @@
       "url-filter": ".*",
       "if-domain": [
         "zoeaegyral.com"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "zoeajullwotj.com"
       ]
     },
     "action": {
@@ -1124170,6 +1129032,17 @@
     "trigger": {
       "url-filter": ".*",
       "if-domain": [
+        "zqlsmizzadmso.space"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
         "zqmmambgpkdlv.site"
       ]
     },
@@ -1125524,6 +1130397,17 @@
       "url-filter": ".*",
       "if-domain": [
         "ztsgftfoxqhqz.site"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "ztshhkjnazxuo.site"
       ]
     },
     "action": {
@@ -1127196,6 +1132080,17 @@
       "url-filter": ".*",
       "if-domain": [
         "zxcjijwocylga.online"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "if-domain": [
+        "zxcockofrx.com"
       ]
     },
     "action": {
